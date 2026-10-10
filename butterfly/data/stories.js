@@ -752,6 +752,14 @@
       country: 'Mauritius',
       lat: -20.43,
       lon: 57.37
+    },
+    {
+      id: 'faizabad',
+      name: 'Faizabad',
+      region: 'Uttar Pradesh',
+      country: 'India',
+      lat: 26.77,
+      lon: 82.14
     }
   ];
   var MIGRATIONS = [];
@@ -5936,6 +5944,93 @@
       source: 'Karsh',
       relatedStories: ['the-gto', 'miscalculated-touchdown'],
       dateAdded: '2026-09-06'
+    },
+
+    {
+      id: 'the-valley-of-death',
+      title: 'The Day I Almost Became a Doctor (Without Ever Entering Medical School)',
+      hook: 'I knew exactly where my carotid artery was. That turned out to be the problem.',
+      warning: 'There is barbed wire in this one, and blood, and a seventeen-year-old who knew too much anatomy for his own comfort.',
+      year: 1973,
+      approximateDate: 'Summer, 1973',
+      strand: 'dad',
+      location: 'Faizabad, Uttar Pradesh, India',
+      place: 'faizabad',
+      category: 'adventure',
+      tags: [
+        'india', 'faizabad', 'uttar pradesh', 'bicycle', 'medical school',
+        'exams', 'childhood', 'books', 'hindi', 'near misses', 'strangers',
+        'parenting'
+      ],
+      people: [
+        { name: 'Dad', relation: 'me, seventeen, not yet a doctor' },
+        { name: 'Dinesh', relation: 'my friend, who sensibly went home' },
+        { name: 'A passerby', relation: 'name never known. He pushed the bicycle backward.' }
+      ],
+      story: [
+        'My medical career was decided long before I was old enough to object.',
+        'I was barely two years old when a small-town doctor saved my life.',
+        'My parents drew a very simple conclusion: “This boy will become a doctor.”',
+        'Throughout my childhood, they repeated it until it stopped feeling like a career choice and started feeling like a court sentence.',
+        'Fast forward to the summer of 1973 in Faizabad, UP, India.',
+        'I was 17, and the pressure was ferocious. Roughly 200,000 candidates were battling for just 600 medical seats.',
+        'I was studying at my house with everything I had, alongside my friend Dinesh. We lived in an old, battered house surrounded by acres of plotting, unruly wilderness.',
+        'Eventually, Dinesh got bored, called it a day, and went home.',
+        'I was left alone with my textbooks, my bicycle, and far too much imagination.',
+        'I looked out at the overgrown bushes and thought: *Why study when I can have an adventure?*',
+        'I’d been reading Maut Ki Ghaati (The Valley of Death) by my favorite Hindi thriller writer, Ibne Safi B.A.',
+        'I grabbed my bicycle, walked past my family in the house, and announced grandly,',
+        { kind: 'shout', text: '“I’m going to explore the Valley of Death!”' },
+        'They laughed.',
+        'I set off.',
+        'I pedaled furiously into the overgrown wilderness, ducking low under hanging branches and swerving around small ditches like a stunt rider. Leaves slapped my face, the tires bounced over hidden rocks, and I felt utterly invincible.',
+        'I negotiated the narrow, hidden path and suddenly spotted a paved road ahead.',
+        'Victory! I had conquered the Valley of Death.',
+        'My 17-year-old ego swelled as I pedaled faster to clear the final little hump separating the dirt from the road.',
+        'My front wheel crossed it.',
+        'My rear wheel reached the crest.',
+        'And then—',
+        { kind: 'beat', text: 'WHACK.' },
+        'A tremendous jolt, followed by excruciating pain in my neck.',
+        'I had overlooked one tiny detail.',
+        { kind: 'reveal', text: 'Someone had stretched a single strand of barbed wire across the path. Exactly at neck height.' },
+        'I slammed on the bicycle brakes, but gravity ignored me.',
+        'My front wheel was over the hump, trying to roll down. The barbed wire was holding my neck back.',
+        'I was stuck in a deadly, mid-air tug-of-war on a bicycle.',
+        'I tried to shout for help, but not even a hiss escaped. The wire was already strangling me.',
+        'I squeezed the brakes harder, but a sharp spike began piercing my skin. A trickle of blood ran down my throat.',
+        'If I pushed backward with my feet, I had to release the brakes. If I released the brakes even slightly, the bicycle rolled forward, and the wire tightened.',
+        'I was 17 years old, trapped on a bicycle in the middle of nowhere, having a very intimate relationship with a rusty fence.',
+        'And this is where my future medical training really backfired.',
+        'I knew anatomy.',
+        'I knew exactly where my carotid artery was.',
+        'I calmly calculated that if the spike went deeper, I would pass out, drop the bicycle, and hang there.',
+        'My medical career was about to end before I even learned how to write illegible prescriptions.',
+        'I began to cry.',
+        'Two fluids were now running down my body: tears and blood.',
+        '(There was a third fluid, but we will maintain a dignified, permanent silence about that one).',
+        'It felt like hours, though it was probably only minutes.',
+        'Then, a miracle.',
+        'A solitary passerby appeared on the deserted road.',
+        'He rushed over, pushed the bicycle backward, and disentangled my neck.',
+        'No heroic music. No dramatic speech.',
+        'Just a random stranger resetting my mortal coil.',
+        'I stumbled home, holding my bleeding neck with one hand and wheeling my treacherous bicycle with the other.',
+        'I had received my very first practical lesson in human anatomy.',
+        'I learned precisely where the carotid artery lives.',
+        'I learned that a 17-year-old boy armed with a bicycle, a thriller novel, and a wild imagination is a hazard to public safety.',
+        'And above all, I learned one crucial rule of parenting:',
+        'When a teenager stands in your living room and announces he is going to “The Valley of Death”...',
+        { kind: 'landing', text: 'You should probably chain his bicycle to the nearest tree.' }
+      ],
+      artifact: {
+        label: 'Memory artifact',
+        title: 'Maut Ki Ghaati — The Valley of Death',
+        line: 'A thriller by Ibne Safi B.A. Read before setting off. Not consulted during.'
+      },
+      source: 'Dad, in his own words',
+      relatedStories: ['sunil'],
+      dateAdded: '2026-10-10'
     }
   ];
 
