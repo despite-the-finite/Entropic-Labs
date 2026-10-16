@@ -6044,7 +6044,7 @@
     {
       id: 'mexican-coast-guard',
       title: 'The Mexican Coast Guard',
-      hook: 'Free tequila in the middle of the ocean is not hospitality. It is sedation.',
+      hook: 'Free tequila shots in the middle of the ocean. That should have been the first clue.',
       year: 2022,
       approximateDate: '2022',
       strand: 'kush-carole',
@@ -6069,14 +6069,14 @@
         { name: 'Nick', relation: 'her new husband' },
         { name: 'The captain', relation: 'who brought out the tequila' },
         { name: 'The youngest deckhand', relation: 'about fourteen, swimming with a bucket' },
-        { name: 'Three dudes in a fishing boat', relation: 'the Mexican Coast Guard' }
+        { name: 'Three guys in a fishing boat', relation: 'the Mexican Coast Guard' }
       ],
       story: [
-        'Destination weddings are a double-edged sword. On one hand, you get an all-expenses-socialized excuse to fly to paradise. On the other, you are entirely at the mercy of whatever itinerary the bride has put together.',
-        'In 2022, Carole and I found ourselves on the gorgeous island of Isla Mujeres in Mexico, celebrating her sister Hanna and her new husband, Nick. The trip had been nothing short of magical. A whole crew of us — bridesmaids, groomsmen, and close friends who had made the trek from the States — were shacked up at the same resort. Every day was a blur of sunshine, swimming, dining, and consuming slightly more tequila than is legally recommended by health professionals.',
-        'Naturally, Hanna had planned the crown jewel of group activities for day three or four: a catamaran tour around the island.',
-        { kind: 'heading', text: 'Setting Sail into Bliss' },
-        'We boarded a massive, beautiful 30-to-40-foot catamaran right out of the port of Isla Mujeres. The vibes were immaculate. Reggaeton was blasting through the speakers, beers were cracking open before the dock even faded from view, and twenty Americans were living their absolute best lives.',
+        'Destination weddings are a double-edged sword. On one hand, you get a socially acceptable excuse to fly to paradise. On the other, you are completely at the mercy of whatever itinerary the bride has put together.',
+        'In 2022, Carole and I were on Isla Mujeres in Mexico for her sister Hanna’s wedding to Nick. A whole crew of us — bridesmaids, groomsmen, friends who had made the trek from the States — were shacked up at the same resort, and every day was a blur of sunshine, swimming, dinners, and slightly more tequila than health professionals recommend.',
+        'For day three or four, Hanna had planned the crown jewel of the group activities: a catamaran tour around the island.',
+        { kind: 'heading', text: 'Setting Sail' },
+        'We boarded a big, beautiful 40-foot catamaran right out of the port of Isla Mujeres. Reggaeton was blasting, beers were cracking open before the dock faded from view, and twenty Americans were having the time of their lives.',
         {
           kind: 'image',
           src: 'img/trails/mexican-coast-guard.jpg',
@@ -6090,44 +6090,44 @@
           kind: 'plan',
           lead: 'The itinerary was simple:',
           items: [
-            'Stop One: Snorkeling in the open water.',
-            'Stop Two: A secret, totally deserted beach on the south end of the island, accessible only by boat.',
-            'The Ultimate Goal: Maximum tanning, drinking, and good times.'
+            'Snorkeling in open water.',
+            'A secret, deserted beach on the south end of the island, only reachable by boat.',
+            'Maximum tanning, drinking, and good times.'
           ]
         },
-        'When the captain finally cut the engines and announced, “Okay, here is where we snorkel!” I looked around and immediately could tell there was engine trouble brewing. We weren’t anywhere near a coral reef or marine life — just floating in a random, barren patch of deep blue Atlantic water. Since I was practically blind without my glasses and didn’t want to risk becoming a permanent fixture of the ocean floor, I opted to stay behind on deck while the rest of the crew splashed in.',
-        'That’s when I heard it. Beneath the thump-thump of the bass, there was a distinct, grinding chug-chug-chug coming from the hull. The captain was trying to restart the motor. It cranked once. Twice. Thrice.',
-        '*Surely I’m just hallucinating this over the music,* I thought. Everything is fine.',
-        'Everyone climbed back aboard, drying off, shaking out their hair, and grabbing fresh beers. The party resumed instantly. But I could still feel it — that low, desperate vibration of a mechanical engine begging for mercy and failing.',
+        'When the captain finally cut the engines and announced, “Okay, here is where we snorkel!” I looked around and could tell something was off. We weren’t anywhere near a reef — just floating in a random patch of deep blue Caribbean. Since I’m practically blind without my glasses and didn’t want to become a permanent fixture of the sea floor, I stayed on deck while everyone else splashed in.',
+        'That’s when I heard it. Under the thump of the bass, a grinding chug-chug-chug from the hull. The captain was trying to restart the motor. It cranked once. Twice. Three times.',
+        '*Surely I’m just hearing things over the music,* I thought. Everything is fine.',
+        'Everyone climbed back aboard, shook out their hair, and grabbed fresh beers. The party picked right back up. But I could still feel it — that low, desperate vibration of an engine begging for mercy and not getting it.',
         { kind: 'heading', text: 'The Tequila Smoke Screen' },
         'Then came the plot twist.',
-        'Without warning, the crew emerged from below deck carrying trays and trays of tequila shots. Now, hard liquor wasn’t part of our prepaid package. Free shots in the middle of a random stretch of ocean? Suspicious.',
-        'About five minutes later, it dawned on me with terrifying clarity:',
+        'Out of nowhere, the crew came up from below deck with trays and trays of tequila shots. Hard liquor wasn’t part of our package. Free shots in the middle of the ocean? Suspicious.',
+        'About five minutes later, it dawned on me:',
         { kind: 'beat', text: 'We were stranded.' },
-        'The captain hadn’t brought out the tequila out of the goodness of his heart; he was operating a floating hostage situation and needed to sedate twenty Americans before panic set in. For a full hour, we were liquored up under the guise of an impromptu fiesta while the crew desperately jabbered into walkie-talkies in rapid-fire Spanish.',
-        'Eventually, the tipsiness wore off for everyone else, too. The music stopped. The reality set in: Are we actually stranded in the Atlantic Ocean outside of Mexico?',
+        'The captain hadn’t brought out the tequila out of the goodness of his heart. He had twenty Americans to sedate before anyone panicked. For a full hour we were liquored up under the guise of an impromptu fiesta while the crew jabbered into walkie-talkies in rapid-fire Spanish.',
+        'Eventually the buzz wore off for everyone else too. The music stopped. The question went around the deck: are we actually stranded in the Caribbean Sea off the coast of Mexico?',
         { kind: 'heading', text: 'Enter the “Coast Guard”' },
-        'After another hour of drifting and high-stakes shrugs from the crew, the captain didn’t even bother with a microphone — he just yelled out across the deck,',
+        'After another hour of drifting and shrugs from the crew, the captain didn’t bother with the microphone. He just yelled across the deck,',
         { kind: 'shout', text: '“Do not worry, my friends, the Mexican Coast Guard is coming to save us!”' },
         '(Lol.)',
-        'A collective cheer erupted. Twenty wedding guests pumped their fists in the air. Hell yes! We pictured a sleek, grey military vessel slicing through the waves, flashing lights, heavily armed officials rescuing us from our maritime doom.',
-        'Forty minutes later, a tiny, single-outboard-motor fishing boat puttered into view. Three dudes sat inside, looking like they had just wrapped up a quiet Tuesday morning catching red snapper.',
+        'A cheer went up. Twenty wedding guests pumped their fists. We pictured a sleek grey military vessel slicing through the waves, lights flashing, armed officers pulling us back from our maritime doom.',
+        'Forty minutes later, a tiny fishing boat with a single outboard motor puttered into view. Three guys sat in it, looking like they had just wrapped up a quiet Tuesday morning catching red snapper.',
         { kind: 'reveal', text: 'This was the Mexican Coast Guard.' },
-        'The captain of our multi-ton, multi-thousand-dollar luxury catamaran locked eyes with his buddy in a motorized walnut shell, tossed a frayed rope across, and yelled something encouraging in Spanish. Miraculously, a connection was made.',
+        'The captain of our multi-ton luxury catamaran locked eyes with his buddy in the walnut shell, tossed a frayed rope across, and yelled something encouraging in Spanish. Somehow, it held.',
         { kind: 'heading', text: 'The Modelo Toll Bridge' },
-        'What followed was a masterclass in nautical engineering and sheer absurdity. That tiny fishing boat began towing our massive 40-foot catamaran back toward civilization at a blistering pace of roughly half a mile per hour.',
-        'As we limped along at that snail’s pace, someone started a chant, and before long we were all hilariously shouting it across the open waves. It was more funny than anything.',
+        'That little boat started towing our 40-foot catamaran back toward civilization at roughly half a mile an hour.',
+        'Somewhere along the way somebody started a chant, and before long the whole boat was shouting it across the water. It was more funny than anything.',
         { kind: 'shout', text: '“I wanna goooo hooome!”' },
-        'In the meantime, our captain needed to pay our rescuers. His method of payment? He sent our youngest deckhand — a kid who looked about fourteen years old — waist-deep into the open ocean with a plastic bucket.',
-        'That brave kid swam across the open water, clutching the bucket like a priceless artifact, and handed it over to the fishermen. Inside were *four cold Modelos*.',
-        'The rescue boat captain took one look at the beers, beamed with pride, popped the top off a Modelo, and cheered. It was peak Mexico.',
+        'Meanwhile, our captain had to pay our rescuers. His method? He sent the youngest deckhand — a kid who looked about fourteen — into the open ocean with a plastic bucket.',
+        'That brave kid swam across, holding the bucket up like a priceless artifact, and handed it over to the fishermen. Inside were *four cold Modelos*.',
+        'The fisherman took one look, beamed, popped the top off one, and raised it to us. Peak Mexico.',
         { kind: 'heading', text: 'Just in Time' },
-        'Against all odds, the jerry-rigged towing operation worked. We limped back to the dock just as the afternoon sun was starting to dip.',
-        'Carole and I had a notoriously fancy, formal dinner reservation booked at the resort for 7:00 PM. Thanks to our “Coast Guard” escort, we didn’t miss a beat. We sprinted off the pier, ran straight to our hotel rooms, showered off the saltwater and tequila sweat, threw on our finest resort wear, and made our reservation right on time.',
-        'To this day, whenever anyone brings up Hanna and Nick’s wedding, we don’t talk about the ceremony.',
+        'The tow worked. We limped back to the dock just as the sun was starting to dip.',
+        'Carole and I had a fancy dinner reservation at the resort for 7:00 that night. We sprinted off the pier, ran to our room, showered off the salt and the tequila sweat, threw on our best resort wear, and made it right on time.',
+        'To this day, when anyone brings up Hanna and Nick’s wedding, we don’t talk about the ceremony.',
         {
           kind: 'landing',
-          text: 'We talk about the day we were rescued by three guys in a fishing boat, financed entirely by four Modelos and a dream.'
+          text: 'We talk about the day we got rescued by three guys in a fishing boat, financed entirely by four Modelos and a dream.'
         }
       ],
       artifact: {
@@ -6139,14 +6139,6 @@
           { label: 'Receipt', text: 'A grin, a cheer, and the top popped off one of them.' }
         ]
       },
-      /* The telling says Atlantic, and the telling stands. The archive's
-         own line below carries the geography. */
-      notes: [
-        {
-          by: 'The archive',
-          text: 'The water around Isla Mujeres is the Caribbean Sea rather than the open Atlantic. Nobody aboard was checking, and the story is kept as told.'
-        }
-      ],
       source: 'Kush, in his own words',
       relatedStories: ['the-gto', 'miscalculated-touchdown'],
       dateAdded: '2026-10-16'
