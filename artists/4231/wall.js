@@ -3,8 +3,8 @@
  * Two jobs, both small:
  *
  *   1. Paint the wall behind the piece onto the canvas: tar black, thrown
- *      splats of paint with their drips, clouds of overspray, stencilled
- *      crowns and arrows, and a crowd of old tags underneath the new piece.
+ *      splats of paint with their drips, clouds of overspray, and a few
+ *      stencilled crowns and arrows.
  *      Painted once, from a seeded random so it is the same wall on every
  *      visit, and repainted only when the width changes. No loop: the
  *      only things that move on this page are CSS, and CSS stops them under
@@ -37,20 +37,7 @@
   if(canvas && canvas.getContext){
     var ctx = canvas.getContext('2d');
 
-    // Words on the wall. Names and numbers from the page itself, and the kind
-    // of thing that gets written on a wall — nothing that claims to be a fact.
-    var WORDS = [
-      '4231', 'CAESAR', 'SWIFT', 'DRE', 'THIS', 'SHIT', 'EST 02', '2002',
-      'NO MERCY', 'MIC CHECK', 'ONE TWO', 'PEACE', 'RETIRED', 'STILL UP',
-      'FOUR', 'TWO', 'THREE', 'ONE', 'WHO?', 'NEXT', '★', '✕✕', 'RIP',
-      'DISS', 'CYPHER', 'BARS', 'WE OUT', '#1', 'OK', 'EL'
-    ];
     var PALETTE = ['#C8FF00', '#FF3D00', '#B600FF', '#00E5FF'];
-    var HANDS = [
-      'Impact, Haettenschweiler, "Arial Narrow Bold", "Arial Black", sans-serif',
-      '"Brush Script MT", "Segoe Script", "Bradley Hand", "Comic Sans MS", cursive',
-      '"Arial Black", Arial, sans-serif'
-    ];
 
     // One thrown splat: an irregular blob, a few satellite drops, and drips
     // running down from its underside.
@@ -156,22 +143,6 @@
         g.addColorStop(1, tone + '0)');
         ctx.fillStyle = g;
         ctx.fillRect(0, 0, w, h);
-      }
-
-      // old tags underneath
-      var n = Math.round(w * h / 26000);
-      for(i = 0; i < n; i++){
-        var word = WORDS[Math.floor(r() * WORDS.length)];
-        var size = 16 + r() * 44;
-        ctx.save();
-        ctx.translate(r() * w, r() * h);
-        ctx.rotate((r() - 0.5) * 0.9);
-        ctx.font = (r() < 0.5 ? 'bold ' : '') + size + 'px ' + HANDS[Math.floor(r() * HANDS.length)];
-        var col = r() < 0.3 ? '#F3EBDD' : PALETTE[Math.floor(r() * PALETTE.length)];
-        ctx.globalAlpha = 0.06 + r() * 0.16;
-        if(r() < 0.35){ ctx.lineWidth = 1.5; ctx.strokeStyle = col; ctx.strokeText(word, 0, 0); }
-        else { ctx.fillStyle = col; ctx.fillText(word, 0, 0); }
-        ctx.restore();
       }
 
       // soft clouds of overspray

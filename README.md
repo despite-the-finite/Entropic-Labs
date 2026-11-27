@@ -93,9 +93,9 @@ type. The piece — the four digits in wildstyle, a lime 4, a violet 2, an orang
 cut from their painting at double size and feathered into the wall; so are the
 crowned signature on the kerb, the three portraits, the boombox, the cassette
 and the train, all in `artists/4231/img/`. The wall behind them is painted once onto a canvas by
-`wall.js` from a seeded random: thrown paint with its drips, overspray,
-stencilled crowns and arrows, old tags, the same wall on every visit, and it
-never animates. A city skyline (static SVG, generated once) and a boombox sit
+`wall.js` from a seeded random: thrown paint with its drips, overspray and a
+few stencilled crowns and arrows, the same wall on every visit, and it never
+animates. A city skyline (static SVG, generated once) and a boombox sit
 behind the piece, and the studio's mark sits top left as plain text. Nothing
 else on the page is a raster. The poster below is panels: the crew, the palette
 (named, with hex values), three members, the story, the music, the puzzle, and
