@@ -174,8 +174,6 @@ a.sr-only:focus{
   transform-origin: left center;
   line-height: var(--line);
 }
-.plus{ display: inline-block; transform: rotate(8deg) scale(1.15); }
-.solo{ font-size: 0.6em; color: var(--pencil); margin-left: 0.4em; }
 
 /* =========================================================== sheet 2: brief */
 
@@ -218,10 +216,6 @@ a.sr-only:focus{
   font-family: var(--font-hand);
   font-size: clamp(1.05rem, 0.8rem + 1vw, 1.45rem);
   color: var(--pen);
-}
-.form dd.blank{
-  /* a status nobody wrote down: the line is left as it was */
-  height: var(--line);
 }
 .body-pen{
   margin: var(--line) 0 0;

@@ -102,12 +102,12 @@ genre and that the group is no longer active — and invents nothing around it.
 **Assignment** (`artists/assignment/`) is two sheets of notepad paper on the
 desk: white, ruled, a red margin, torn off the pad along the top, dog-eared and
 yellowed at the edges, with the grain of cheap stock laid over them by an SVG
-noise filter. The name is scribbled across the first sheet in ballpoint — block
-letters set as SVG paths, filled with a hatch and run through a small
-displacement so the lines wobble like a pen — and the two S's face each other,
-the way the name was always written. The second sheet is the brief, filled in
-like homework; the *Status* line is left blank because nobody has said, and the
-blank is the honest answer. Nothing on the page moves.
+noise filter. The name is scratched across the first sheet in ballpoint: each
+letter is a few pen strokes gone over three or four times with a wobble, baked
+into the SVG by a small script so nothing is drawn at load, and the two S's face
+each other, the way the name was always written. The second sheet is the brief,
+filled in like homework — a solo nu metal project, 2003, retired. Nothing on
+the page moves.
 
 **Finding the walls.** The studio page's *Behind the board* fact list carries an
 *Earlier names* row in both builds (`studio.html` and `m/index.html`). The names
