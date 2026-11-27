@@ -346,17 +346,18 @@ a.sr-only:focus{
   margin: 0;
   font-family: var(--font-tag);
   font-style: italic;
-  font-size: clamp(1.2rem, 0.8rem + 1.3vw, 1.8rem);
-  letter-spacing: 0.04em;
+  font-size: clamp(1.2rem, 0.8rem + 1.1vw, 1.65rem);
+  letter-spacing: 0.03em;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  white-space: nowrap;
   align-items: baseline;
   gap: 0.5em;
   transform: rotate(-1.2deg);
   transform-origin: left center;
 }
 .roster span{ -webkit-text-stroke: 1px var(--tar); text-shadow: 2px 2px 0 var(--tar); }
-.roster i{ font-style: normal; color: var(--paper-dim); font-size: 0.7em; }
+.roster i{ font-style: normal; color: var(--paper-dim); font-size: 0.65em; }
 .r-caesar{ color: var(--violet); }
 .r-swift{ color: var(--orange); }
 .r-dre{ color: var(--cyan); }
