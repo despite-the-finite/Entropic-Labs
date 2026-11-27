@@ -55,6 +55,10 @@
   <img class="boombox" src="img/boombox.png" width="262" height="205" alt="" aria-hidden="true" decoding="async">
 
   <p class="crumb" aria-hidden="true">ARTISTS / 4231</p>
+  <p class="mark" aria-hidden="true">
+    <svg viewBox="0 0 32 32" focusable="false"><path d="M16 2 L29 9.5 V22.5 L16 30 L3 22.5 V9.5 Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M9 20 L16 8 L23 20 M11.5 16 H20.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>THE ENTROPIC<br>STUDIO</span>
+  </p>
 
   <div class="piece-wrap">
     <h1 class="sr-only">4231 — rap crew, est. 2002</h1>
@@ -197,7 +201,7 @@
   <section class="panel panel--crew" id="who">
     <div class="crew-text">
       <h2 class="tagline t-lime">THE CREW</h2>
-      <p class="lede">Formed in 2002. Three friends, one crew. Hip hop the way the early 2000s made it: real writing in the verses, and most of those verses aimed at somebody.</p>
+      <p class="lede">Formed in 2002. Three friends, one crew. Hip hop, graffiti, and a shared love for the art.</p>
       <p class="roster" aria-label="Caesar, Swift and Dre"><span class="r-caesar">CAESAR</span><i>×</i><span class="r-swift">SWIFT</span><i>×</i><span class="r-dre">DRE</span></p>
     </div>
     <dl class="specs">
@@ -208,6 +212,18 @@
     </dl>
   </section>
 
+  <section class="panel panel--palette" aria-labelledby="palette-h">
+    <h2 class="tagline t-lime" id="palette-h">COLOR PALETTE</h2>
+    <ul class="palette">
+      <li style="--sw:#C8FF00"><span>Acid Lime</span><code>#C8FF00</code></li>
+      <li style="--sw:#FF3D00"><span>Burning Orange</span><code>#FF3D00</code></li>
+      <li style="--sw:#B600FF"><span>Ultra Violet</span><code>#B600FF</code></li>
+      <li style="--sw:#00E5FF"><span>Electric Cyan</span><code>#00E5FF</code></li>
+      <li style="--sw:#F3EBDD"><span>Dirty White</span><code>#F3EBDD</code></li>
+      <li style="--sw:#101010"><span>Tar Black</span><code>#101010</code></li>
+    </ul>
+  </section>
+
   <ul class="members" id="crew">
 
     <li class="panel member member--caesar">
@@ -216,7 +232,7 @@
       </figure>
       <h3 class="tag-name">CAESAR</h3>
       <p class="motto">The steady one. Finds the balance.</p>
-      <p class="bio">Not the bookworm, not the jock. The one who could talk to both and get the room to agree on something. The cool one, and the glue, and he'll tell you which of those mattered more.</p>
+      <p class="bio">Not the bookworm, not the jock. The one who could talk to both, and get the room to agree.</p>
       <ul class="traits">
         <li>Position: centre</li>
         <li>Between: Swift and Dre</li>
@@ -230,7 +246,7 @@
       </figure>
       <h3 class="tag-name">SWIFT</h3>
       <p class="motto">The spark. Always on.</p>
-      <p class="bio">Curly hair, quick mind, quicker feet. The crew's footballer, and the guy who had the answer before you'd finished the question. Nerdy on paper. Lethal in a cypher.</p>
+      <p class="bio">Curly hair, quick mind, quicker feet. Had the answer before you'd finished the question.</p>
       <ul class="traits">
         <li>Hair: curly</li>
         <li>Weapon: the comeback</li>
@@ -244,7 +260,7 @@
       </figure>
       <h3 class="tag-name">DRE</h3>
       <p class="motto">The presence. Brings the energy.</p>
-      <p class="bio">Tall, half Black and half white, and good-looking enough to get away with most of what he said on a track. The jock of the three, and the one people looked at first when the beat dropped.</p>
+      <p class="bio">Tall, half Black and half white, and good-looking enough to get away with most of what he said on a track.</p>
       <ul class="traits">
         <li>Position: front</li>
         <li>Height: an advantage</li>
@@ -257,7 +273,8 @@
   <section class="panel panel--story" id="story">
     <h2 class="tagline t-lime">THE STORY</h2>
     <p>Three friends. A crew. A shared passion for hip hop, graffiti and the culture.</p>
-    <p><strong>4231</strong> is more than a name. It is a reminder of a time, a place and a crew. The group is no longer active. This wall stays up.</p>
+    <p><strong>4231</strong> is more than a name. It is a reminder of a time, a place and a crew.</p>
+    <p>No longer active. The wall stays up.</p>
     <img class="story-art" src="img/train.png" width="212" height="214" alt="" aria-hidden="true" loading="lazy" decoding="async">
   </section>
 
@@ -265,7 +282,8 @@
     <h2 class="tagline t-violet">THE MUSIC</h2>
     <p class="kicker">Tracks. Verses. Vibes.</p>
     <img class="music-art" src="img/cassette.png" width="344" height="136" alt="A drawn cassette tape with 4231 written on the label." loading="lazy" decoding="async">
-    <p>Hip hop, early-2000s issue. Intelligent lyrics, and a generous habit of dissing. Nothing from it is online here.</p>
+    <p>Hip hop. Intelligent lyrics. Generous dissing.</p>
+    <p>Nothing from it is online here.</p>
   </section>
 
   <section class="panel panel--puzzle" id="meaning">
@@ -273,6 +291,7 @@
     <p>The name is a rearrangement. Take the word <em>THIS</em>, number the letters one to four, then read them in the order <strong>4 · 2 · 3 · 1</strong>.</p>
 
     <div class="cipher-board" id="cipher" data-state="this">
+      <p class="bigword" id="readout" aria-live="polite"><b>THIS</b>.</p>
       <ol class="tiles" aria-live="polite" aria-label="The word THIS, each letter numbered">
         <li class="tile" data-letter="T" data-n="1"><span class="letter">T</span><span class="num">1</span></li>
         <li class="tile" data-letter="H" data-n="2"><span class="letter">H</span><span class="num">2</span></li>
@@ -280,21 +299,16 @@
         <li class="tile" data-letter="S" data-n="4"><span class="letter">S</span><span class="num">4</span></li>
       </ol>
       <button class="decode" id="decode" type="button" aria-controls="cipher">Rearrange</button>
-      <p class="readout" id="readout" aria-live="polite">Reads: <b>THIS</b></p>
     </div>
   </section>
 
 </main>
 
 <footer class="kerb">
-  <ul class="palette" aria-label="The colours this wall is painted in">
-    <li style="--sw:#C8FF00"><span>Acid Lime</span><code>#C8FF00</code></li>
-    <li style="--sw:#FF3D00"><span>Burning Orange</span><code>#FF3D00</code></li>
-    <li style="--sw:#B600FF"><span>Ultra Violet</span><code>#B600FF</code></li>
-    <li style="--sw:#00E5FF"><span>Electric Cyan</span><code>#00E5FF</code></li>
-    <li style="--sw:#F3EBDD"><span>Dirty White</span><code>#F3EBDD</code></li>
-    <li style="--sw:#101010"><span>Tar Black</span><code>#101010</code></li>
-  </ul>
+  <p class="signature" aria-hidden="true">
+    <svg class="sig-crown" viewBox="0 0 64 40" focusable="false"><path d="M4 36 L10 10 L24 24 L32 4 L40 24 L54 10 L60 36 Z" fill="#FF3D00" stroke="#101010" stroke-width="3" stroke-linejoin="round"/></svg>
+    <span>4231</span>
+  </p>
   <p class="stencil">THE WALL IS RETIRED. THE PAINT IS NOT.</p>
   <!-- The way back. A formula tagged on the kerb, the same one carved on the
        foyer's sill. It is a link; it does not announce itself. -->

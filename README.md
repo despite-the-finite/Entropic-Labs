@@ -95,11 +95,15 @@ visitor's fonts. The wall behind them is painted once onto a canvas by
 `wall.js` from a seeded random: thrown paint with its drips, overspray,
 stencilled crowns and arrows, old tags, the same wall on every visit, and it
 never animates. A city skyline (static SVG, generated once) and a boombox sit
-behind the piece. The portraits of the three personas, the boombox, the
-cassette and the train are cut from the crew's own artwork and live in
-`artists/4231/img/`; nothing else on the page is a raster. The only motion is
-CSS — the cracks pulsing, a portrait lifting on hover, the cipher sliding — and
-all of it stops under `prefers-reduced-motion`. The explicit-content sticker is
+behind the piece, and the studio's mark sits top left as plain text. The
+portraits of the three personas, the boombox, the cassette and the train are
+cut from the crew's own artwork and live in `artists/4231/img/`; nothing else
+on the page is a raster. The poster below is panels: the crew, the palette
+(named, with hex values), three members, the story, the music, the puzzle, and
+a crowned signature on the kerb. The wall is meant to feel alive, so there is
+motion in it — drips that slowly run, sparks that twinkle, skyline windows
+that blink, panels and the boombox that answer the hand, the cipher sliding —
+and all of it is CSS that stops under `prefers-reduced-motion`. The explicit-content sticker is
 a plain black-and-white badge in the jewel-case manner of the era, not anyone's
 trademark. The puzzle panel does the one trick the name does: THIS, numbered
 one to four, read in the order 4·2·3·1. The copy keeps to what is known — three
