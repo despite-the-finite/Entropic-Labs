@@ -86,18 +86,25 @@ small and unannounced — so a visitor who knows the building can find the door
 and one who does not sees graffiti. A visually hidden skip link at the top of
 each page gives screen readers the same way home.
 
-**4231** (`artists/4231/`) is a graffiti piece. The four digits are hand-set
-SVG paths — a block letter each, skewed, extruded, filled, with a shine and a
-crack of light through it — on an acid burst, so the lettering never depends on
-a visitor's fonts. The brick wall behind them is painted once onto a canvas by
-`wall.js` from a seeded random, so it is the same wall on every visit, and it
-never animates; the only motion on the page is CSS (a lamp flicker, the cracks
-pulsing, the cipher sliding) and all of it stops under `prefers-reduced-motion`.
-The explicit-content sticker is a plain black-and-white badge in the jewel-case
-manner of the era, not anyone's trademark. The cipher at the bottom does the
-one trick the name does: THIS, numbered one to four, read in the order 4·2·3·1.
-The copy keeps to what is known — three members, their personas, the year, the
-genre and that the group is no longer active — and invents nothing around it.
+**4231** (`artists/4231/`) is a poster on tar-black, in four colours: acid
+lime, ultra violet, burning orange and electric cyan, with dirty white for the
+type. The four digits are hand-set SVG paths — a block letter each, skewed,
+extruded, keylined in white, filled, with a shine and a crack of light through
+it — over splats of the same four colours, so the lettering never depends on a
+visitor's fonts. The wall behind them is painted once onto a canvas by
+`wall.js` from a seeded random: thrown paint with its drips, overspray,
+stencilled crowns and arrows, old tags, the same wall on every visit, and it
+never animates. A city skyline (static SVG, generated once) and a boombox sit
+behind the piece. The portraits of the three personas, the boombox, the
+cassette and the train are cut from the crew's own artwork and live in
+`artists/4231/img/`; nothing else on the page is a raster. The only motion is
+CSS — the cracks pulsing, a portrait lifting on hover, the cipher sliding — and
+all of it stops under `prefers-reduced-motion`. The explicit-content sticker is
+a plain black-and-white badge in the jewel-case manner of the era, not anyone's
+trademark. The puzzle panel does the one trick the name does: THIS, numbered
+one to four, read in the order 4·2·3·1. The copy keeps to what is known — three
+members, their personas, the year, the genre and that the group is no longer
+active — and invents nothing around it.
 
 **Assignment** (`artists/assignment/`) is two sheets of notepad paper on the
 desk: white, ruled, a red margin, torn off the pad along the top, dog-eared and
