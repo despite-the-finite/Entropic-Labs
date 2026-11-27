@@ -23,7 +23,7 @@ have keep working.
 - `games.html` — the games page: video game design as a minor function of the studio.
 - `observatory.html` + `observatory/` — the Observatory: an interactive star chart of things worth wondering about. One responsive page rather than a desktop page plus an `m/` twin; see below.
 - `butterfly.html` + `butterfly/` — Butterfly Trails: an interactive family archive, built around what small moments led to. Same single-responsive-page arrangement as the Observatory; see below.
-- `artists/4231/` — the first of the artist walls: one page per alias the studio has recorded under, each with its own art. See *Artist walls* below.
+- `artists/` — the artist walls: one page per alias the studio has recorded under, each with its own art (`4231/`, `assignment/`). See *Artist walls* below.
 - `play/meridian/` — a hosted copy of *Donnell and McBurns: An EPC Epic*, Version 1, so it's playable straight from the site. Read-only; see `play/meridian/UPSTREAM.md` for the source commit and how to refresh it.
 - `play/meridian-v2/` — Version 2 of the same game, the graphical overhaul, from its own repository. Sits alongside Version 1 rather than replacing it; see `play/meridian-v2/UPSTREAM.md`.
 - `play/wandering-words/` — a hosted copy of *Indra and the Wandering Words*, same arrangement; see `play/wandering-words/UPSTREAM.md`.
@@ -98,6 +98,21 @@ manner of the era, not anyone's trademark. The cipher at the bottom does the
 one trick the name does: THIS, numbered one to four, read in the order 4·2·3·1.
 The copy keeps to what is known — three members, their personas, the year, the
 genre and that the group is no longer active — and invents nothing around it.
+
+**Assignment** (`artists/assignment/`) is two sheets of notepad paper on the
+desk: white, ruled, a red margin, torn off the pad along the top, dog-eared and
+yellowed at the edges, with the grain of cheap stock laid over them by an SVG
+noise filter. The name is scribbled across the first sheet in ballpoint — block
+letters set as SVG paths, filled with a hatch and run through a small
+displacement so the lines wobble like a pen — and the two S's face each other,
+the way the name was always written. The second sheet is the brief, filled in
+like homework; the *Status* line is left blank because nobody has said, and the
+blank is the honest answer. Nothing on the page moves.
+
+**Finding the walls.** The studio page's *Behind the board* fact list carries an
+*Earlier names* row in both builds (`studio.html` and `m/index.html`). The names
+that have walls are links, styled to read exactly like the names beside them.
+That row is the only way in from the building, and it is meant to be.
 
 ## The foyer
 

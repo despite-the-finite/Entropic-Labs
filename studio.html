@@ -431,6 +431,11 @@
   .manifesto .fact-list, .producer-text .fact-list{ list-style: none; margin: 0; padding: 0; font-family: var(--font-mono); font-size: 0.82rem; color: var(--ash); display: flex; flex-direction: column; gap: 0.7rem; }
   .manifesto .fact-list li, .producer-text .fact-list li{ display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px dashed var(--hairline); padding-bottom: 0.7rem; }
   .manifesto .fact-list span:last-child, .producer-text .fact-list span:last-child{ color: var(--paper); font-variant-numeric: tabular-nums; }
+  /* The earlier names. Some of them are walls of their own under artists/; the
+     links read exactly as the names beside them, by design. */
+  .fact-list .aliases span:last-child{ text-align: right; }
+  .fact-list .aliases a{ color: inherit; text-decoration: none; }
+  .fact-list .aliases a:hover{ color: var(--trace); }
   @media (max-width: 780px){ .manifesto{ grid-template-columns: 1fr; } }
 
   /* ---------- PRODUCER ---------- */
@@ -755,6 +760,7 @@
           <ul class="fact-list">
             <li><span>Role</span><span>Lead producer / owner</span></li>
             <li><span>Recording as</span><span>Despite the Finite</span></li>
+            <li class="aliases"><span>Earlier names</span><span>HardWare · <a href="artists/4231/">4231</a> · <a href="artists/assignment/">Assignment</a> · MusicalLSD · Vlackjaw Slajanus</span></li>
             <li><span>Focus</span><span>Recording, mixing, production</span></li>
           </ul>
         </div>

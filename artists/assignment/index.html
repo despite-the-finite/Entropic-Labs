@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Assignment</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0712">
+<meta name="description" content="Assignment — a one-man rap and rock project, est. 2003. Written on notepad paper, the way it started.">
+<link rel="stylesheet" href="sheet.css">
+<!--
+  Assignment. One of the artist walls — see README, "Artist walls".
+
+  This one is a sheet of notepad paper: white, ruled, a red margin, torn off
+  the pad along the top and worn at the edges, with the name scribbled on it in
+  ballpoint. The two S's in the name face each other, the way it was always
+  written. The lettering is SVG paths filled with a hatch and run through a
+  small displacement so the lines wobble like a pen; the paper grain is an SVG
+  noise filter. Nothing is loaded from anywhere else and nothing on the page
+  moves.
+-->
+</head>
+<body>
+
+<a class="sr-only" href="../../index.html">Back to The Entropic Labs</a>
+
+<!-- filters shared by every sheet: paper grain, and the pen wobble -->
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="2003" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.26  0 0 0 0.22 0"/>
+    </filter>
+    <filter id="pen" x="-5%" y="-10%" width="110%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#1E3A9C" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="hatch2" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#1E3A9C" stroke-width="1.4" opacity="0.7"/>
+    </pattern>
+    <!-- the letters, block set, 96 wide by 140 tall -->
+    <path id="lA" fill-rule="evenodd" d="M0 140 L34 0 H66 L100 140 H70 L62 108 H38 L30 140 Z M44 82 H56 L50 50 Z"/>
+    <path id="lS" d="M0 0 H96 V34 H34 V54 H96 V140 H0 V106 H62 V88 H0 Z"/>
+    <path id="lI" d="M0 0 H96 V34 H62 V106 H96 V140 H0 V106 H34 V34 H0 Z"/>
+    <path id="lG" d="M0 0 H96 V40 H34 V106 H62 V88 H46 V58 H96 V140 H0 Z"/>
+    <path id="lN" d="M0 0 H30 L66 80 V0 H96 V140 H66 L30 60 V140 H0 Z"/>
+    <path id="lM" d="M0 0 H28 L48 56 L68 0 H96 V140 H68 V62 L54 100 H42 L28 62 V140 H0 Z"/>
+    <path id="lE" d="M0 0 H96 V34 H34 V54 H84 V86 H34 V106 H96 V140 H0 Z"/>
+    <path id="lT" d="M0 0 H96 V34 H64 V140 H32 V34 H0 Z"/>
+  </defs>
+</svg>
+
+<main class="desk">
+
+  <!-- ============================================================ sheet 1 -->
+  <header class="sheet sheet--title" id="top">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="holes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="dogear" aria-hidden="true"></div>
+
+    <h1 class="sr-only">Assignment — rap and rock, est. 2003</h1>
+
+    <!-- the name, scribbled. Ten letters; the fourth is the third mirrored,
+         so the two S's face each other. -->
+    <svg class="scrawl" viewBox="-30 -70 1130 300" aria-hidden="true" focusable="false">
+      <g class="ink" filter="url(#pen)" stroke="#1E3A9C" stroke-width="4" stroke-linejoin="round" paint-order="stroke">
+        <g transform="translate(0 20) rotate(-3 50 70)">
+          <use href="#lA" fill="url(#hatch)"/><use href="#lA" fill="url(#hatch2)"/><use href="#lA" fill="none"/>
+        </g>
+        <g transform="translate(112 10) rotate(2 48 70)">
+          <use href="#lS" fill="url(#hatch)"/><use href="#lS" fill="url(#hatch2)"/><use href="#lS" fill="none"/>
+        </g>
+        <!-- the mirrored S -->
+        <g transform="translate(318 16) scale(-1 1) rotate(-2 48 70)">
+          <use href="#lS" fill="url(#hatch)"/><use href="#lS" fill="url(#hatch2)"/><use href="#lS" fill="none"/>
+        </g>
+        <g transform="translate(330 6) rotate(1 48 70)">
+          <use href="#lI" fill="url(#hatch)"/><use href="#lI" fill="url(#hatch2)"/><use href="#lI" fill="none"/>
+        </g>
+        <g transform="translate(438 18) rotate(-2 48 70)">
+          <use href="#lG" fill="url(#hatch)"/><use href="#lG" fill="url(#hatch2)"/><use href="#lG" fill="none"/>
+        </g>
+        <g transform="translate(548 8) rotate(3 48 70)">
+          <use href="#lN" fill="url(#hatch)"/><use href="#lN" fill="url(#hatch2)"/><use href="#lN" fill="none"/>
+        </g>
+        <g transform="translate(658 14) rotate(-1 48 70)">
+          <use href="#lM" fill="url(#hatch)"/><use href="#lM" fill="url(#hatch2)"/><use href="#lM" fill="none"/>
+        </g>
+        <g transform="translate(770 4) rotate(2 48 70)">
+          <use href="#lE" fill="url(#hatch)"/><use href="#lE" fill="url(#hatch2)"/><use href="#lE" fill="none"/>
+        </g>
+        <g transform="translate(878 16) rotate(-3 48 70)">
+          <use href="#lN" fill="url(#hatch)"/><use href="#lN" fill="url(#hatch2)"/><use href="#lN" fill="none"/>
+        </g>
+        <g transform="translate(988 8) rotate(2 48 70)">
+          <use href="#lT" fill="url(#hatch)"/><use href="#lT" fill="url(#hatch2)"/><use href="#lT" fill="none"/>
+        </g>
+
+        <!-- the underline, gone over three times -->
+        <g fill="none" stroke-width="3.5" stroke-linecap="round">
+          <path d="M-10 182 C 200 172, 480 192, 760 178 S 1020 170, 1090 184"/>
+          <path d="M4 190 C 240 182, 520 198, 800 186 S 1040 180, 1084 192" opacity="0.8"/>
+          <path d="M-6 197 C 180 206, 560 190, 1070 200" opacity="0.6"/>
+        </g>
+      </g>
+
+      <!-- marginalia in the same pen -->
+      <g class="margin-ink" fill="#1E3A9C" font-family="'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Brush Script MT', cursive">
+        <!-- a lightning bolt over the I -->
+        <polygon points="372,-62 346,-14 364,-14 342,34 384,-24 366,-24 388,-62" fill="none" stroke="#1E3A9C" stroke-width="3" stroke-linejoin="round" filter="url(#pen)"/>
+        <!-- est. 2003, circled -->
+        <text x="958" y="-18" font-size="28" transform="rotate(-6 958 -18)">est. 2003</text>
+        <ellipse cx="1010" cy="-26" rx="78" ry="26" fill="none" stroke="#1E3A9C" stroke-width="2.5" transform="rotate(-6 1010 -26)" filter="url(#pen)"/>
+        <!-- a doodled star -->
+        <path d="M70 -40 L78 -18 L102 -18 L83 -4 L90 18 L70 4 L50 18 L57 -4 L38 -18 L62 -18 Z" fill="none" stroke="#1E3A9C" stroke-width="2.5" stroke-linejoin="round" filter="url(#pen)"/>
+      </g>
+    </svg>
+
+    <p class="pen-line">rap <span class="plus">+</span> rock <span class="solo">(one man)</span></p>
+  </header>
+
+  <!-- ============================================================ sheet 2 -->
+  <section class="sheet sheet--form" id="brief">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="dogear dogear--left" aria-hidden="true"></div>
+
+    <h2 class="form-title">Assignment</h2>
+
+    <dl class="form">
+      <div><dt>Name</dt><dd>Assignment</dd></div>
+      <div><dt>Subject</dt><dd>Rap <span class="plus">+</span> Rock</dd></div>
+      <div><dt>Students</dt><dd>One. A solo project.</dd></div>
+      <div><dt>Date</dt><dd>2003</dd></div>
+      <div><dt>Status</dt><dd class="blank" aria-label="left blank"><span class="sr-only">left blank</span></dd></div>
+    </dl>
+
+    <p class="body-pen">Assignment started in 2003, the year after 4231, and it was one person this time. Rap and rock in the same songs. Everything else about it is on sheets that have not been found yet.</p>
+
+    <!-- the way back, written small in the margin in pencil -->
+    <a class="boltz" href="../../index.html" aria-label="S equals k log W — The Entropic Labs">S = k · log W</a>
+  </section>
+
+</main>
+
+<footer class="kerb">
+  <p>Torn off the pad. Kept.</p>
+</footer>
+
+</body>
+</html>
