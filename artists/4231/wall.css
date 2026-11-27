@@ -7,12 +7,12 @@
    portraits, the story, the music, the puzzle, and a kerb with the palette
    and the way back.
 
-   The piece itself is paths, so it never depends on a visitor's fonts; the
-   headings and tags use the heaviest condensed face a machine is likely to
-   have and fall back without breaking.
+   The piece, the portraits and the rest of the artwork are the crew's own,
+   cut from one painting (img/); the headings and tags use the heaviest
+   condensed face a machine is likely to have and fall back without breaking.
 
-   prefers-reduced-motion: the cracks stop pulsing, the cipher swaps instantly,
-   the hover lifts stop. Everything keeps its place and weight.
+   prefers-reduced-motion: the windows stop blinking, the cipher swaps
+   instantly, the hover lifts stop. Everything keeps its place and weight.
    ========================================================================== */
 
 :root{
@@ -161,45 +161,18 @@ a.sr-only:focus{
 }
 .piece{
   display: block;
-  width: 100%;
+  width: min(100%, 880px);
   height: auto;
-  overflow: visible;
+  margin-left: -2%;
   filter: drop-shadow(0 18px 24px rgba(0,0,0,0.6));
 }
 @media (prefers-reduced-motion: no-preference){
-  .piece .drip{
-    transform-box: fill-box;
-    transform-origin: 50% 0;
-    animation: run 14s ease-in-out infinite alternate;
-  }
-  .digit-2 .drip{ animation-delay: -4s; }
-  .digit-3 .drip{ animation-delay: -8s; }
-  .digit-1 .drip{ animation-delay: -11s; }
-  @keyframes run{ from { transform: scaleY(0.72); } to { transform: scaleY(1.08); } }
-  .piece .sparks polygon{
-    transform-box: fill-box;
-    transform-origin: center;
-    animation: twinkle 2.8s ease-in-out infinite;
-  }
-  .piece .sparks polygon:nth-child(2){ animation-delay: -1s; }
-  .piece .sparks polygon:nth-child(3){ animation-delay: -1.9s; }
-  @keyframes twinkle{ 0%, 100% { transform: scale(0.7) rotate(0deg); opacity: 0.6; } 50% { transform: scale(1.15) rotate(20deg); opacity: 1; } }
   .skyline .blink{ animation: blink 8s steps(1, end) infinite; }
   @keyframes blink{ 0%, 62%, 100% { opacity: 1; } 64%, 80% { opacity: 0.15; } 82%, 88% { opacity: 1; } 90% { opacity: 0.2; } }
   .boombox{ transition: transform 0.6s cubic-bezier(0.2, 0.9, 0.2, 1.2); }
   .wall:hover .boombox{ transform: rotate(-2deg) translateY(-6px); }
   .panel{ transition: transform 0.45s ease, box-shadow 0.45s ease; }
   .panel:hover{ transform: translateY(-4px) rotate(-0.3deg); box-shadow: inset 0 0 0 1px rgba(0,0,0,0.6), 0 18px 40px rgba(0,0,0,0.6); }
-  .piece .crack{ animation: crack 3.6s ease-in-out infinite; }
-  .digit-2 .crack{ animation-delay: -0.9s; }
-  .digit-3 .crack{ animation-delay: -1.8s; }
-  .digit-1 .crack{ animation-delay: -2.7s; }
-  @keyframes crack{
-    0%, 100% { opacity: 0.55; }
-    45%       { opacity: 1; }
-    52%       { opacity: 0.7; }
-    58%       { opacity: 1; }
-  }
 }
 
 /* the line under the piece, brushed in two colours */
@@ -620,20 +593,12 @@ a.sr-only:focus{
   justify-items: center;
 }
 .signature{
-  margin: 0.4rem 0 0;
-  display: grid;
-  justify-items: center;
-  gap: 0;
-  font-family: var(--font-tag);
-  font-style: italic;
-  font-size: clamp(2.4rem, 1.6rem + 3vw, 4rem);
-  line-height: 0.9;
-  color: var(--lime);
-  -webkit-text-stroke: 1.5px var(--tar);
-  text-shadow: 3px 3px 0 var(--tar), 5px 5px 0 rgba(200,255,0,0.35);
-  transform: rotate(-6deg);
+  width: clamp(96px, 10vw, 140px);
+  height: auto;
+  margin: 0.2rem 0 -0.4rem;
+  transform: rotate(-4deg);
+  filter: drop-shadow(0 8px 14px rgba(0,0,0,0.6));
 }
-.sig-crown{ width: 1em; height: auto; margin-bottom: -0.1em; transform: rotate(8deg); }
 .kerb .stencil{ opacity: 0.55; }
 
 /* The way back. Handstyle, the grey of an old tag, no underline, no pointer

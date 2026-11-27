@@ -88,21 +88,20 @@ each page gives screen readers the same way home.
 
 **4231** (`artists/4231/`) is a poster on tar-black, in four colours: acid
 lime, ultra violet, burning orange and electric cyan, with dirty white for the
-type. The four digits are hand-set SVG paths — a block letter each, skewed,
-extruded, keylined in white, filled, with a shine and a crack of light through
-it — over splats of the same four colours, so the lettering never depends on a
-visitor's fonts. The wall behind them is painted once onto a canvas by
+type. The piece — the four digits in wildstyle, a lime 4, a violet 2, an orange
+3 and a cyan 1, keylined in white and dripping — is the crew's own lettering,
+cut from their painting at double size and feathered into the wall; so are the
+crowned signature on the kerb, the three portraits, the boombox, the cassette
+and the train, all in `artists/4231/img/`. The wall behind them is painted once onto a canvas by
 `wall.js` from a seeded random: thrown paint with its drips, overspray,
 stencilled crowns and arrows, old tags, the same wall on every visit, and it
 never animates. A city skyline (static SVG, generated once) and a boombox sit
-behind the piece, and the studio's mark sits top left as plain text. The
-portraits of the three personas, the boombox, the cassette and the train are
-cut from the crew's own artwork and live in `artists/4231/img/`; nothing else
-on the page is a raster. The poster below is panels: the crew, the palette
+behind the piece, and the studio's mark sits top left as plain text. Nothing
+else on the page is a raster. The poster below is panels: the crew, the palette
 (named, with hex values), three members, the story, the music, the puzzle, and
 a crowned signature on the kerb. The wall is meant to feel alive, so there is
-motion in it — drips that slowly run, sparks that twinkle, skyline windows
-that blink, panels and the boombox that answer the hand, the cipher sliding —
+motion in it — skyline windows that blink, panels and the boombox that answer
+the hand, the cipher sliding —
 and all of it is CSS that stops under `prefers-reduced-motion`. The explicit-content sticker is
 a plain black-and-white badge in the jewel-case manner of the era, not anyone's
 trademark. The puzzle panel does the one trick the name does: THIS, numbered
