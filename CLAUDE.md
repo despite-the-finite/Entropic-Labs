@@ -44,6 +44,7 @@ Four rooms hung off one foyer, each a self-contained page:
 | Games | `games.html` | `play/` |
 | Observatory | `observatory.html` | `observatory/` |
 | Butterfly Trails | `butterfly.html` | `butterfly/` |
+| Artist walls | `artists/<alias>/index.html` | `artists/<alias>/` |
 
 ### The data / engine / controller split
 
@@ -104,8 +105,9 @@ throwing.
 
 `studio.html` and `games.html` redirect phones to hand-built twins in `m/` — so a
 copy change to a studio or games section usually needs **the same edit in `m/`**.
-The foyer, Observatory and Butterfly Trails are single responsive pages on purpose
-(they branch internally on viewport and pointer type); never make `m/` twins of them.
+The foyer, Observatory, Butterfly Trails and the artist walls are single responsive
+pages on purpose (they branch internally on viewport and pointer type); never make
+`m/` twins of them.
 
 ### `play/`
 

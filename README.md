@@ -23,6 +23,7 @@ have keep working.
 - `games.html` — the games page: video game design as a minor function of the studio.
 - `observatory.html` + `observatory/` — the Observatory: an interactive star chart of things worth wondering about. One responsive page rather than a desktop page plus an `m/` twin; see below.
 - `butterfly.html` + `butterfly/` — Butterfly Trails: an interactive family archive, built around what small moments led to. Same single-responsive-page arrangement as the Observatory; see below.
+- `artists/4231/` — the first of the artist walls: one page per alias the studio has recorded under, each with its own art. See *Artist walls* below.
 - `play/meridian/` — a hosted copy of *Donnell and McBurns: An EPC Epic*, Version 1, so it's playable straight from the site. Read-only; see `play/meridian/UPSTREAM.md` for the source commit and how to refresh it.
 - `play/meridian-v2/` — Version 2 of the same game, the graphical overhaul, from its own repository. Sits alongside Version 1 rather than replacing it; see `play/meridian-v2/UPSTREAM.md`.
 - `play/wandering-words/` — a hosted copy of *Indra and the Wandering Words*, same arrangement; see `play/wandering-words/UPSTREAM.md`.
@@ -68,6 +69,35 @@ and it loads the `-mobile` images (191KB for all three, against 640KB).
 
 `m/mobile.css` is shared by both mobile pages rather than inlined, so it's cached
 once across them.
+
+## Artist walls
+
+Every alias the studio has recorded under gets a landing page of its own under
+`artists/<alias>/`, with an `index.html`, a stylesheet and a script beside it.
+The aliases never shared a look, so the walls do not either — what they share
+is the arrangement: a hero that *is* the art, a short plain account of who it
+was and what it sounded like, and a way back into the building that is
+deliberately not signposted. Each wall is one responsive page; none gets an
+`m/` twin.
+
+The way back is hidden on purpose. On every wall it is the same thing — the
+Boltzmann formula from the foyer's sill, `S = k · log W`, written somewhere
+small and unannounced — so a visitor who knows the building can find the door
+and one who does not sees graffiti. A visually hidden skip link at the top of
+each page gives screen readers the same way home.
+
+**4231** (`artists/4231/`) is a graffiti piece. The four digits are hand-set
+SVG paths — a block letter each, skewed, extruded, filled, with a shine and a
+crack of light through it — on an acid burst, so the lettering never depends on
+a visitor's fonts. The brick wall behind them is painted once onto a canvas by
+`wall.js` from a seeded random, so it is the same wall on every visit, and it
+never animates; the only motion on the page is CSS (a lamp flicker, the cracks
+pulsing, the cipher sliding) and all of it stops under `prefers-reduced-motion`.
+The explicit-content sticker is a plain black-and-white badge in the jewel-case
+manner of the era, not anyone's trademark. The cipher at the bottom does the
+one trick the name does: THIS, numbered one to four, read in the order 4·2·3·1.
+The copy keeps to what is known — three members, their personas, the year, the
+genre and that the group is no longer active — and invents nothing around it.
 
 ## The foyer
 

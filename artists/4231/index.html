@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>4231</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0712">
+<meta name="description" content="4231 — a three-man rap crew, est. 2002. Hip hop with real writing in it and most of the verses aimed at somebody. No longer active.">
+<link rel="stylesheet" href="wall.css">
+<!--
+  4231. One of the artist walls.
+
+  Each alias the studio has recorded under gets a wall of its own under
+  artists/<alias>/. A wall is a single responsive page — no m/ twin — with its
+  own look, because the aliases never shared one. What they share is the
+  arrangement: a hero that is the art, a short plain account of who it was,
+  and a way back to the building that is deliberately not signposted.
+
+  This one is a graffiti piece. The letters are hand-set SVG paths so the
+  lettering does not depend on whichever fonts a visitor's machine has; the
+  wall behind them is painted once on a canvas by wall.js and never animates.
+  Nothing here is loaded from anywhere else.
+-->
+</head>
+<body>
+
+<a class="sr-only" href="../../index.html">Back to The Entropic Labs</a>
+
+<header class="wall" id="top">
+  <canvas class="wall-paint" id="wall" aria-hidden="true"></canvas>
+  <div class="wall-grime" aria-hidden="true"></div>
+  <div class="lamp" aria-hidden="true"></div>
+
+  <div class="piece-wrap">
+    <h1 class="sr-only">4231 — rap crew, est. 2002</h1>
+
+    <!-- The piece. Four digits, each a block letter with a skew, an extrusion,
+         a fill, a shine and a crack of light through it; a burst behind them;
+         drips under them. aria-hidden because the h1 above carries the name. -->
+    <svg class="piece" viewBox="-60 -40 640 300" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="g4" x1="0" y1="0" x2="0.3" y2="1">
+          <stop offset="0" stop-color="#E3B4FF"/><stop offset="0.45" stop-color="#A855F7"/><stop offset="1" stop-color="#5B1A9E"/>
+        </linearGradient>
+        <linearGradient id="g2" x1="0" y1="0" x2="0.3" y2="1">
+          <stop offset="0" stop-color="#FFE08A"/><stop offset="0.45" stop-color="#FF8A1F"/><stop offset="1" stop-color="#C2330A"/>
+        </linearGradient>
+        <linearGradient id="g3" x1="0" y1="0" x2="0.3" y2="1">
+          <stop offset="0" stop-color="#C9FFFB"/><stop offset="0.45" stop-color="#2FE0C7"/><stop offset="1" stop-color="#0B6E7A"/>
+        </linearGradient>
+        <linearGradient id="g1" x1="0" y1="0" x2="0.3" y2="1">
+          <stop offset="0" stop-color="#FFC2EC"/><stop offset="0.45" stop-color="#FF3FA0"/><stop offset="1" stop-color="#9B0B4F"/>
+        </linearGradient>
+        <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity="0.55"/>
+          <stop offset="0.42" stop-color="#fff" stop-opacity="0.08"/>
+          <stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="burstFill" cx="0.5" cy="0.5" r="0.6">
+          <stop offset="0" stop-color="#F6FF7A"/><stop offset="0.6" stop-color="#D7F23A"/><stop offset="1" stop-color="#9DBF14"/>
+        </radialGradient>
+        <filter id="spray" x="-10%" y="-10%" width="120%" height="120%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4231" result="n"/>
+          <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.35 0" result="grain"/>
+          <feComposite in="grain" in2="SourceGraphic" operator="in" result="g2"/>
+          <feBlend in="SourceGraphic" in2="g2" mode="multiply"/>
+        </filter>
+        <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="3.5" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <filter id="haze" x="-40%" y="-40%" width="180%" height="180%">
+          <feGaussianBlur stdDeviation="18"/>
+        </filter>
+        <!-- the four digits, as paths -->
+        <path id="d4" fill-rule="evenodd" d="M62 0 H96 V140 H62 V108 H0 V74 Z M62 38 L34 70 H62 Z"/>
+        <path id="d2" d="M0 0 H96 V78 L44 106 H96 V140 H0 V96 L58 58 V36 H0 Z"/>
+        <path id="d3" d="M0 0 H96 V140 H0 V106 H60 V88 H22 V54 H60 V36 H0 Z"/>
+        <path id="d1" d="M0 0 H72 V106 H96 V140 H4 V106 H34 V36 H0 Z"/>
+        <clipPath id="c4"><use href="#d4"/></clipPath>
+        <clipPath id="c2"><use href="#d2"/></clipPath>
+        <clipPath id="c3"><use href="#d3"/></clipPath>
+        <clipPath id="c1"><use href="#d1"/></clipPath>
+      </defs>
+
+      <!-- haze behind the whole piece -->
+      <ellipse cx="260" cy="120" rx="300" ry="130" fill="#7C4DFF" opacity="0.35" filter="url(#haze)"/>
+
+      <!-- the burst -->
+      <g class="burst" transform="translate(260 112)">
+        <polygon fill="url(#burstFill)" stroke="#1A0B26" stroke-width="7" stroke-linejoin="round" filter="url(#spray)"
+          points="-300,-20 -236,-70 -226,-118 -168,-98 -150,-150 -92,-116 -48,-156 -14,-110 40,-150 70,-100 130,-130 150,-82 220,-100 214,-50 290,-40 250,0 300,46 236,60 246,118 180,98 170,150 108,116 60,154 20,112 -30,150 -70,104 -126,136 -140,90 -220,104 -208,50 -286,36 -240,4"/>
+      </g>
+
+      <!-- 4 -->
+      <g class="digit digit-4" transform="translate(0 30) skewX(-9) rotate(-4 48 70)">
+        <use href="#d4" fill="#1A0B26" transform="translate(14 16)"/>
+        <use href="#d4" fill="#3B0E63" transform="translate(7 8)"/>
+        <polygon fill="url(#g4)" stroke="#1A0B26" stroke-width="9" stroke-linejoin="round" paint-order="stroke" points="0,74 -30,91 0,108"/>
+        <use href="#d4" fill="url(#g4)" stroke="#1A0B26" stroke-width="9" stroke-linejoin="round" paint-order="stroke" filter="url(#spray)"/>
+        <g clip-path="url(#c4)">
+          <rect x="-10" y="-10" width="120" height="160" fill="url(#shine)"/>
+          <polyline class="crack" points="80,2 72,30 86,48 70,74 84,98 66,120 78,140" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" filter="url(#glow)"/>
+          <polyline class="crack" points="30,110 44,96 36,84" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" opacity="0.8"/>
+        </g>
+        <path class="drip" fill="#7A2BCF" d="M70 140 c0 10 -4 26 -4 36 a4 4 0 0 0 8 0 c0 -10 -2 -26 -2 -36 Z"/>
+        <path class="drip" fill="#7A2BCF" d="M24 108 c0 6 -3 14 -3 20 a3 3 0 0 0 6 0 c0 -6 -1 -14 -1 -20 Z"/>
+      </g>
+
+      <!-- 2 -->
+      <g class="digit digit-2" transform="translate(126 22) skewX(-9) rotate(3 48 70)">
+        <use href="#d2" fill="#1A0B26" transform="translate(14 16)"/>
+        <use href="#d2" fill="#7A1C05" transform="translate(7 8)"/>
+        <polygon fill="url(#g2)" stroke="#1A0B26" stroke-width="9" stroke-linejoin="round" paint-order="stroke" points="96,106 128,123 96,140"/>
+        <use href="#d2" fill="url(#g2)" stroke="#1A0B26" stroke-width="9" stroke-linejoin="round" paint-order="stroke" filter="url(#spray)"/>
+        <g clip-path="url(#c2)">
+          <rect x="-10" y="-10" width="120" height="160" fill="url(#shine)"/>
+          <polyline class="crack" points="20,-2 32,22 18,40 36,60" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" filter="url(#glow)"/>
+          <polyline class="crack" points="10,142 24,124 14,112" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" opacity="0.8"/>
+        </g>
+        <path class="drip" fill="#D8470F" d="M40 140 c0 12 -5 30 -5 42 a4 4 0 0 0 8 0 c0 -12 -1 -30 -1 -42 Z"/>
+      </g>
+
+      <!-- 3 -->
+      <g class="digit digit-3" transform="translate(254 34) skewX(-9) rotate(-3 48 70)">
+        <use href="#d3" fill="#1A0B26" transform="translate(14 16)"/>
+        <use href="#d3" fill="#084C56" transform="translate(7 8)"/>
+        <polygon fill="url(#g3)" stroke="#1A0B26" stroke-width="9" stroke-linejoin="round" paint-order="stroke" points="96,0 124,-18 118,22"/>
+        <use href="#d3" fill="url(#g3)" stroke="#1A0B26" stroke-width="9" stroke-linejoin="round" paint-order="stroke" filter="url(#spray)"/>
+        <g clip-path="url(#c3)">
+          <rect x="-10" y="-10" width="120" height="160" fill="url(#shine)"/>
+          <polyline class="crack" points="84,-2 76,24 90,46 74,70 88,96 72,122 86,142" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" filter="url(#glow)"/>
+        </g>
+        <path class="drip" fill="#13A6A0" d="M62 140 c0 9 -4 22 -4 31 a4 4 0 0 0 8 0 c0 -9 -2 -22 -2 -31 Z"/>
+        <path class="drip" fill="#13A6A0" d="M20 140 c0 14 -4 26 -4 40 a3.5 3.5 0 0 0 7 0 c0 -14 -1 -26 -1 -40 Z"/>
+      </g>
+
+      <!-- 1 -->
+      <g class="digit digit-1" transform="translate(386 26) skewX(-9) rotate(4 48 70)">
+        <use href="#d1" fill="#1A0B26" transform="translate(14 16)"/>
+        <use href="#d1" fill="#7A0A3E" transform="translate(7 8)"/>
+        <polygon fill="url(#g1)" stroke="#1A0B26" stroke-width="9" stroke-linejoin="round" paint-order="stroke" points="0,0 -28,20 0,36"/>
+        <use href="#d1" fill="url(#g1)" stroke="#1A0B26" stroke-width="9" stroke-linejoin="round" paint-order="stroke" filter="url(#spray)"/>
+        <g clip-path="url(#c1)">
+          <rect x="-10" y="-10" width="120" height="160" fill="url(#shine)"/>
+          <polyline class="crack" points="54,-2 46,26 60,48 44,76 58,100 42,126 56,142" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" filter="url(#glow)"/>
+        </g>
+        <!-- a crown on the one -->
+        <polygon fill="#FFD23F" stroke="#1A0B26" stroke-width="5" stroke-linejoin="round" paint-order="stroke" points="14,-8 26,-34 40,-14 54,-40 68,-14 82,-34 92,-8"/>
+        <path class="drip" fill="#D8186F" d="M50 140 c0 12 -5 28 -5 40 a4 4 0 0 0 8 0 c0 -12 -1 -28 -1 -40 Z"/>
+      </g>
+
+      <!-- bits: stars and a few sparks -->
+      <g fill="#fff" class="sparks">
+        <polygon points="-20,-14 -16,-2 -4,2 -16,6 -20,18 -24,6 -36,2 -24,-2" opacity="0.9"/>
+        <polygon points="520,170 523,180 533,183 523,186 520,196 517,186 507,183 517,180" opacity="0.9"/>
+        <polygon points="250,-28 252,-22 258,-20 252,-18 250,-12 248,-18 242,-20 248,-22" opacity="0.8"/>
+      </g>
+    </svg>
+
+    <p class="stencil stencil-est" aria-label="Established 2002, no longer active"><span>EST. 2002</span><span class="stencil-sep">·</span><span>NO LONGER ACTIVE</span></p>
+  </div>
+
+  <!-- the sticker. Black and white, the way the era put it on a jewel case. -->
+  <div class="advisory" role="img" aria-label="Explicit content. Listener advisory: lyrics may offend.">
+    <span class="adv-top">EXPLICIT</span>
+    <span class="adv-mid">CONTENT</span>
+    <span class="adv-bottom">LISTENER ADVISORY</span>
+  </div>
+</header>
+
+<main class="street">
+
+  <section class="plaque" id="who">
+    <h2 class="tagline">WHO</h2>
+    <p class="lede">4231 was a three-man rap crew formed in 2002: <strong>Caesar</strong>, <strong>Swift</strong> and <strong>Dre</strong>. The music was hip hop the way the early 2000s made it — real writing in the verses, and most of those verses aimed at somebody.</p>
+    <p>The group is no longer active. This wall stays up.</p>
+    <dl class="specs">
+      <div><dt>Genre</dt><dd>Hip hop</dd></div>
+      <div><dt>Era</dt><dd>Early 2000s</dd></div>
+      <div><dt>Mode</dt><dd>Intelligent lyrics. Generous dissing.</dd></div>
+      <div><dt>Status</dt><dd>Inactive</dd></div>
+    </dl>
+  </section>
+
+  <section class="crew" id="crew">
+    <h2 class="tagline">THE CREW</h2>
+    <ul class="members">
+
+      <li class="member member--caesar">
+        <div class="tag-art" aria-hidden="true">
+          <svg class="emblem" viewBox="0 0 64 64" focusable="false">
+            <!-- laurel -->
+            <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+              <path d="M32 54 C18 52 10 40 12 24"/>
+              <path d="M32 54 C46 52 54 40 52 24"/>
+            </g>
+            <g fill="currentColor">
+              <ellipse cx="14" cy="34" rx="3.5" ry="7" transform="rotate(-30 14 34)"/>
+              <ellipse cx="18" cy="44" rx="3.5" ry="7" transform="rotate(-55 18 44)"/>
+              <ellipse cx="15" cy="24" rx="3.5" ry="7" transform="rotate(-10 15 24)"/>
+              <ellipse cx="50" cy="34" rx="3.5" ry="7" transform="rotate(30 50 34)"/>
+              <ellipse cx="46" cy="44" rx="3.5" ry="7" transform="rotate(55 46 44)"/>
+              <ellipse cx="49" cy="24" rx="3.5" ry="7" transform="rotate(10 49 24)"/>
+              <circle cx="32" cy="12" r="4"/>
+            </g>
+          </svg>
+          <span class="tag-name">CAESAR</span>
+        </div>
+        <div class="member-body">
+          <h3>Caesar <small>the middle ground</small></h3>
+          <p>Not the bookworm, not the jock. The one who could talk to both and get the room to agree on something. The cool one, and the glue, and he'll tell you which of those mattered more.</p>
+          <ul class="traits">
+            <li>Position: centre</li>
+            <li>Between: Swift and Dre</li>
+            <li>Built this wall</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="member member--swift">
+        <div class="tag-art" aria-hidden="true">
+          <svg class="emblem" viewBox="0 0 64 64" focusable="false">
+            <!-- a football, with a crack of lightning through it -->
+            <circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-width="3"/>
+            <polygon fill="currentColor" points="32,20 42,27 38,39 26,39 22,27"/>
+            <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+              <path d="M32 20 L32 9"/><path d="M42 27 L52 23"/><path d="M38 39 L45 48"/><path d="M26 39 L19 48"/><path d="M22 27 L12 23"/>
+            </g>
+            <polyline fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" points="36,4 30,24 37,26 28,48"/>
+          </svg>
+          <span class="tag-name">SWIFT</span>
+        </div>
+        <div class="member-body">
+          <h3>Swift <small>the sharp one</small></h3>
+          <p>Curly hair, quick mind, quicker feet. The crew's footballer, and the guy who had the answer before you'd finished the question. Nerdy on paper. Lethal in a cypher.</p>
+          <ul class="traits">
+            <li>Hair: curly</li>
+            <li>Weapon: the comeback</li>
+            <li>Also: a great soccer player</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="member member--dre">
+        <div class="tag-art" aria-hidden="true">
+          <svg class="emblem" viewBox="0 0 64 64" focusable="false">
+            <!-- a microphone -->
+            <rect x="24" y="6" width="16" height="28" rx="8" fill="currentColor"/>
+            <path d="M18 28 c0 10 6 16 14 16 s14 -6 14 -16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M32 44 V56 M22 56 H42" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <g stroke="#1A0B26" stroke-width="1.5" opacity="0.7"><path d="M26 14 H38 M26 20 H38 M26 26 H38"/></g>
+          </svg>
+          <span class="tag-name">DRE</span>
+        </div>
+        <div class="member-body">
+          <h3>Dre <small>the headliner</small></h3>
+          <p>Tall, half Black and half white, and good-looking enough to get away with most of what he said on a track. The jock of the three, and the one people looked at first when the beat dropped.</p>
+          <ul class="traits">
+            <li>Position: front</li>
+            <li>Height: an advantage</li>
+            <li>Mode: the one you noticed</li>
+          </ul>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+  <section class="cipher" id="meaning">
+    <h2 class="tagline">WHAT 4231 MEANS</h2>
+    <p>Number the letters of the word <em>THIS</em> one to four. Then read them in the order <strong>4 · 2 · 3 · 1</strong>.</p>
+
+    <div class="cipher-board" id="cipher" data-state="this">
+      <ol class="tiles" aria-live="polite" aria-label="The word THIS, each letter numbered">
+        <li class="tile" data-letter="T" data-n="1"><span class="letter">T</span><span class="num">1</span></li>
+        <li class="tile" data-letter="H" data-n="2"><span class="letter">H</span><span class="num">2</span></li>
+        <li class="tile" data-letter="I" data-n="3"><span class="letter">I</span><span class="num">3</span></li>
+        <li class="tile" data-letter="S" data-n="4"><span class="letter">S</span><span class="num">4</span></li>
+      </ol>
+      <button class="decode" id="decode" type="button" aria-controls="cipher">Rearrange</button>
+      <p class="readout" id="readout" aria-live="polite">Reads: <b>THIS</b></p>
+    </div>
+    <p class="fine">That is the name. It reads clean until you count.</p>
+  </section>
+
+</main>
+
+<footer class="kerb">
+  <p class="stencil">THE WALL IS RETIRED. THE PAINT IS NOT.</p>
+  <!-- The way back. A formula tagged on the wall, the same one carved on the
+       foyer's sill. It is a link; it does not announce itself. -->
+  <a class="boltz" href="../../index.html" aria-label="S equals k log W — The Entropic Labs">S = k · log W</a>
+</footer>
+
+<script src="wall.js" defer></script>
+</body>
+</html>
